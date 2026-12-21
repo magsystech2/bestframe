@@ -1,8 +1,8 @@
-# Photo Cleaner website
+# Photo Cleaner website (moved)
 
-The privacy policy and support pages of Photo Cleaner (formerly Bestframe), a private photo cleaner for iPhone:
-https://magsystech2.github.io/bestframe/
+Photo Cleaner's pages are now on the MagSys site:
 
-Get it on the App Store: https://apps.apple.com/app/id6843797265
+- Privacy policy: https://magsystech.com/photo-cleaner/privacy
+- Support: https://magsystech.com/photo-cleaner/support
 
-The app's source code is not published here.
+The pages here forward there.
